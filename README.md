@@ -18,7 +18,7 @@
 
 ## 1. 项目介绍
 
-<img width="1840" height="915" alt="数据展示网页" title="数据展示网页" src="https://github.com/user-attachments/assets/00f6b061-4a84-4ad9-a392-57769c525e61" />
+<img width="1840" height="915" alt="串口数据展示网页" title="数据展示网页" src="https://github.com/user-attachments/assets/3c3bbcc2-5ece-4ed2-8010-bd3b8bf83d0a" />
 <img width="1955" height="1360" alt="PCB_3D" title="PCB_3D" src="https://github.com/user-attachments/assets/f0ebabd8-2f1a-452a-b505-a26d23696b5b" />
 <img width="1752" height="897" alt="引脚示意图" title="引脚示意图" src="https://github.com/user-attachments/assets/dbd04705-939f-4974-8283-6c218447a1a8" />
 
