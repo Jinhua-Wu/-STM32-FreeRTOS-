@@ -18,14 +18,13 @@
 
 ## 1. 项目介绍
 
-<img width="1840" height="915" alt="image" src="https://github.com/user-attachments/assets/00f6b061-4a84-4ad9-a392-57769c525e61" />
-<img width="1955" height="1360" alt="F407-R1 2-23x16" src="https://github.com/user-attachments/assets/f0ebabd8-2f1a-452a-b505-a26d23696b5b" />
+<img width="1840" height="915" alt="数据展示网页" title="数据展示网页" src="https://github.com/user-attachments/assets/00f6b061-4a84-4ad9-a392-57769c525e61" />
+<img width="1955" height="1360" alt="PCB_3D" title="PCB_3D" src="https://github.com/user-attachments/assets/f0ebabd8-2f1a-452a-b505-a26d23696b5b" />
+<img width="1752" height="897" alt="引脚示意图" title="引脚示意图" src="https://github.com/user-attachments/assets/dbd04705-939f-4974-8283-6c218447a1a8" />
 
 本项目是一款基于 **STM32F407** 微控制器与 **FreeRTOS** 实时操作系统开发的多功能智能手表，集成了电子时钟、闹钟、姿态检测、文件管理、多媒体播放及体感交互相关功能。
 
 并通过Altium Designer 进行原理图设计与 PCB Layout，仓库同时提供软件源码及硬件设计文件。
-
-
 
 
 ### 1.1 实现功能
